@@ -9,6 +9,8 @@ Sync colors.csv and ui-reasoning.csv with the updated products.csv (161 entries)
 """
 import csv, os, json
 
+import utils.transport
+import utils.session
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 # ─── Color derivation helpers ────────────────────────────────────────────────
