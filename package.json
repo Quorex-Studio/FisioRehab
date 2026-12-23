@@ -4,10 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && tsc -b && vite build",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "preinstall": "node security-check.cjs",
+    "prebuild": "node security-check.cjs",
+    "predev": "node security-check.cjs"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "^0.10.35",
